@@ -1,10 +1,9 @@
 ---
 layout: home
+title: q3w3e3
 ---
 
-# q3w3e3
-
-Doggirl(?) on the internet, I work on satellites, I [take photos](https://www.instagram.com/q3w3e3/) (some get published to a [telegram group](https://t.me/q3film) first).
+Doggirl(?) on the internet, it works on satellites, it [takes photos](https://www.instagram.com/q3w3e3/) (some get published to a [telegram group](https://t.me/q3film) first). Sometimes it [touches bad programming languages](/ckermit/wermit). And, it sails on the lakes and inland seas around Seattle.
 
 ---
 

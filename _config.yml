@@ -50,6 +50,7 @@ exclude:
   - vendor/cache/
   - vendor/gems/
   - vendor/ruby/
+  - ckermit-memory-corruption/
 
 defaults:
   -
