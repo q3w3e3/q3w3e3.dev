@@ -1,3 +1,3 @@
 [submodule "ckermit-memory-corruption"]
 	path = _includes/ckermit-memory-corruption
-	url = git@github.com:q3w3e3/ckermit-memory-corruption.git
+	url = https://github.com/q3w3e3/ckermit-memory-corruption.git
